@@ -33,9 +33,15 @@ Optical/radio comms, HF electronics, radars, lasers & signal processing
 
 # Events
 
-**Online lecture with Jens Gustedt**  
+# Events
+
+**"Program failure in C and some new tools to deal with it" lecture with Jens Gustedt**  
 Author of *Modern C* — organized by me as part of Kernel club activity  
-![April 2026](https://img.shields.io/badge/April_2026-blue?style=for-the-badge) ![Online](https://img.shields.io/badge/Online-grey?style=for-the-badge) [![LinkedIn post](https://img.shields.io/badge/LinkedIn_post-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/posts/kernel-scientific-group-at-agh-university-of-science-and-technology_agh-aghuniversity-computerscience-activity-7449343184566042624-GfCe)
+![April 2026](https://img.shields.io/badge/April_2026-blue?style=for-the-badge) ![Online](https://img.shields.io/badge/Online-grey?style=for-the-badge) [![LinkedIn post](https://img.shields.io/badge/LinkedIn_post-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/dPcvA9eB)
+
+**"Undefined Behaviors" lecture with Robert C. Seacord**  
+Convenor of ISO WG14 (C standard committee), author of *Effective C* — organized by me as part of Kernel club activity  
+![October 2026](https://img.shields.io/badge/October_2026-blue?style=for-the-badge) ![Online](https://img.shields.io/badge/Online-grey?style=for-the-badge) [![LinkedIn post](https://img.shields.io/badge/LinkedIn_post-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/duvS9uzr)
 
 # Hackathons
 
