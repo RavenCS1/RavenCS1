@@ -63,7 +63,7 @@ Europe's largest in-person hackathon — 24h coding at TAURON Arena
   <br/>
   <img src="https://img.shields.io/badge/Nordic_Semiconductor-00A9CE?style=for-the-badge&logo=nordicsemiconductor&logoColor=white" />
   <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-  <img src="https://img.shields.io/badge/Xilinx_FPGA-E01F27?style=for-the-badge&logo=xilinx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Xilinx_FPGA-ED1C24?style=for-the-badge&logo=amd&logoColor=white" />
   <img src="https://img.shields.io/badge/Verilog-1A1A1A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SystemVerilog-1A1A1A?style=for-the-badge" />
 </p>
